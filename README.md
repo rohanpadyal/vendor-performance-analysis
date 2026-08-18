@@ -6,6 +6,23 @@ The insights generated support strategic procurement decisions, vendor evaluatio
 
 ---
 
+## 📊 Dashboard Preview
+
+### Executive Summary
+
+<img width="1152" height="750" alt="Screenshot 2026-08-18 212445" src="https://github.com/user-attachments/assets/a2d90973-7f46-4a46-a329-9451f74ae85d" />
+
+
+### Vendor Performance
+
+<img width="1157" height="743" alt="Screenshot 2026-08-18 212507" src="https://github.com/user-attachments/assets/4dd2e1d3-9d0f-45f6-8334-3b74262d0e51" />
+
+
+### Insights & Recommendations
+
+<img width="1154" height="749" alt="Screenshot 2026-08-18 212716" src="https://github.com/user-attachments/assets/c70dd10a-b867-49ba-9323-db81a3ad948a" />
+
+
 ## 🛠️ Technologies Used
 
 * **Python:** Data cleaning, exploratory data analysis (EDA), and data analysis
